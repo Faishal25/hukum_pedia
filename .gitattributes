@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Indeks pencarian harus tetap sama persis, byte demi byte
+data/** -text
+*.bin binary
+*.png binary

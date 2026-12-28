@@ -1,0 +1,15 @@
+{
+ "graphNodes": 34961,
+ "graphIndexed": 33307,
+ "graphEmpty": 1654,
+ "pdfFiles": 0,
+ "pdfNoText": [],
+ "pdfChunks": 0,
+ "pdfChunksAlreadyInGraph": 0,
+ "pdfDuplicateChunks": 0,
+ "regulations": 700,
+ "chunks": 33307,
+ "terms": 9537,
+ "edges": 346427,
+ "edgesLost": 1006
+}
